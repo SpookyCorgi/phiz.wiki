@@ -1,17 +1,16 @@
-# Unreal Engine without additional app
 **Important! This feature only works on 64bits Windows!**
 
 This is an experimental feature. Might have a lot of bug.
 
 Please open an [issue](https://github.com/SpookyCorgi/phiz/issues) if you face any problems
 
-## Setup up guide
+# Setup up guide
 
 1. Download the latest release of [**phiz-plugin-embedded**](https://github.com/SpookyCorgi/phiz/releases) for your Unreal version. Unzip it.
 2. Copy the ***Plugins*** folder into your { project root } (usually at Documents/Unreal Project/Project Name/)
 3. Copy everything in the ***Content*** folder into **your project Content folder** ({ project root }/Content/)
 
-### For metahuman
+## For metahuman
 
 4. Open your metahuman blueprint and navigate to **Face** component.
 
@@ -36,7 +35,7 @@ Please open an [issue](https://github.com/SpookyCorgi/phiz/issues) if you face a
 
     ![image](https://user-images.githubusercontent.com/37282156/212818741-01d6abed-9708-4c76-a778-807220ec2afd.png)
 
-## FAQ
+# FAQ
 - **Nothing happens when I clicked play what's wrong?**
 
     If you see *"LogTemp: Error: Main script connection error! Likely crash, stopping main script."* in your log, that's a known bug from NodeJs Unreal plugin this example is using. Restart your scene a couple times and then it might work.
