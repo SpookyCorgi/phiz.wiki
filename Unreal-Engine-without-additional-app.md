@@ -25,7 +25,7 @@ Please open an [issue](https://github.com/SpookyCorgi/phiz/issues) if you face a
 
     ![image](https://user-images.githubusercontent.com/37282156/212818081-19417d39-e809-4ba3-8940-240bf475da7f.png)
     
-7. Copy the **8 character code** from the website and paste it to the **ID** section in BP_Node's details panel.
+7. Copy the **8 character code**(start with "p-") from the [website](https://phizmocap.dev) and paste it to the **ID** section in BP_Node's details panel.
     
     ![image](https://user-images.githubusercontent.com/37282156/212818380-88120db3-52cc-4f6f-8c74-5a1be3f80ecf.png)
     
