@@ -9,5 +9,5 @@
 * [Unreal Basic Usage](https://github.com/SpookyCorgi/phiz/wiki/Unreal-Basic-Usage)
 * [Unreal Metahuman Example](https://github.com/SpookyCorgi/phiz/wiki/Unreal-Metahuman-Example)
 
-** OSC App**
+**OSC App**
 * [App Installation](https://github.com/SpookyCorgi/phiz/wiki/App-Installation)
