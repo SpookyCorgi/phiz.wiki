@@ -1,5 +1,6 @@
 **Blendshapes**
 * [Names and Orders](https://github.com/SpookyCorgi/phiz/wiki/Blendshapes-Format)
+* [App Installation](https://github.com/SpookyCorgi/phiz/wiki/App-Installation)
 
 **Unity**
 * [Unity Basic Usage](https://github.com/SpookyCorgi/phiz/wiki/Unity-Basic-Usage)
